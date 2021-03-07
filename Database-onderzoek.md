@@ -15,9 +15,7 @@ Ik ben verder gaan kijken op de website onder het kopje _learn_ en daarna _What 
 
 Hier laten ze een tutorial zien van hoe MongoDB werkt en hoe je de code van de database kan implementeren in je eigen code. Ook had ik gekozen voor de MongoDB versie die lokaal draait en niet de Atlas versie. Hier heb ik voor gekozen omdat je voor de online versie altijd wifi nodig hebt en op het moment dat ik mijn database wil laten draaien en mijn wifi doet het niet, ik geen data kan ophalen. 
 
-De installatie van MongoDB heb ik aan de hand van een gebruiksaanwijzing van het vak backend development gedaan. 
-Dit ging niet vlekkeloos. Bij mij kon ik al na een paar commands niet meer verder, mijn terminal herkende de command `mongod` niet. Dus ben ik verder op Google gaan kijken, verder was dit bij andere studenten namelijk wel gewoon gelukt. 
-
+De installatie van MongoDB heb ik met de handleiding van de website doorlopen. Bij MongoDB moet je de stappen heel goed lezen. Zo moet je bij macOS eerst nog Homebrew eerst nog downloaden, anders werkt heel MongoDB niet. Door dit soort stapjes duurde het wel langer, maar uiteindelijk was de installatie goed gelukt. 
 
 
 ## Mongoose
@@ -33,9 +31,11 @@ Daarna zet je meerdere dingen in je eigen code.
 
 Door Mongoose te gebruiken kan je makkelijker schemas maken en gebruiken. Mongoose heeft op dit moment 8 verschillende schema types. 
 
+
 ## Kleine recap
 Dus MongoDB is een database die jou documenten in collections laat opslaan met een dynamische structuur. 
 Mongoose is een JavaScript bibliotheek die helpt om schemas te definiëren met 'strongly typed data'. Met Mongoose kan je een Model creëren gebaseerd op een specifiek schema.
+
 
 ### Mijn keuze
 Na het installeren en gebruiken van MongoDB dacht ik dat het handig was om te kijken hoe Mongoose werkte, misschien vond ik dit wel fijner. Tijdens de download van Mongoose is het mij niet gelukt om deze te koppelen en hier dus mee te werken. Dit vond ik zelf jammer omdat ik al van klasgenoten had gehoord dat zij zelf Mongoose ook fijner vonden. Daarna ben ik gaan kijken naar MongoDB Compass en dit werkt nu heel fijn voor mij. De database is makkelijk te vinden, de Collections staan fijn uit elkaar en de gegevens zijn ook goed te vinden.
